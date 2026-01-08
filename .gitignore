@@ -1,0 +1,30 @@
+# Dependencies
+node_modules
+deployment/client_static_build
+deployment/backend_code/node_modules
+
+# Environment Variables
+.env
+.env.local
+
+# Build Output
+dist
+dist-ssr
+*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+api_debug_log.txt
+
+# OS
+.DS_Store
+Thumbs.db
